@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #43e97b, #38f9d7);
+}
+
+.result-container {
+    width: 400px;
+    margin: 150px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #43e97b;
+    color: white;
+    border-radius: 5px;
+}
+
+a:hover {
+    background: #28a745;
+}
